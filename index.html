@@ -1,454 +1,276 @@
 
 <!DOCTYPE html>
-<html lang="ml">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Archa ❤️</title>
+<title>Happy Birthday Archa 💗</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: Georgia, serif;
-  color: #814c68;
-  text-align: center;
-  background: linear-gradient(135deg,#fff0f5,#fce4ec,#f3e5f5);
-  overflow-x: hidden;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe0ec, #f8c8dc, #fce4ec);
+    color: #8b3157;
+    text-align: center;
+    overflow-x: hidden;
 }
 
 section {
-  padding: 65px 20px;
+    padding: 55px 20px;
 }
 
 h1 {
-  font-size: 42px;
-  color: #d45c91;
-  margin: 20px 0;
+    font-size: 35px;
+    margin-bottom: 18px;
 }
 
 h2 {
-  color: #d45c91;
-  margin-bottom: 22px;
+    margin-bottom: 22px;
+    font-size: 27px;
 }
 
 p {
-  line-height: 1.9;
+    font-size: 17px;
+    line-height: 1.8;
 }
 
 .hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background: linear-gradient(145deg,#ffe0ec,#f3dcff);
-  padding: 25px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
 }
 
-.flower {
-  font-size: 75px;
-  animation: float 3s infinite;
+.date {
+    background: #fff0f5;
+    padding: 10px 22px;
+    border-radius: 25px;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+.subtitle {
+    max-width: 350px;
+    margin: 10px auto 25px;
 }
 
 button {
-  background: #e78bb2;
-  border: none;
-  border-radius: 30px;
-  padding: 14px 25px;
-  color: white;
-  font-size: 16px;
-  margin: 15px 5px;
-  cursor: pointer;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    background: #e75480;
+    color: white;
+    font-size: 16px;
+    margin: 12px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #d88aa8;
+}
+
+button:active {
+    transform: scale(0.96);
 }
 
 .card {
-  max-width: 520px;
-  margin: auto;
-  padding: 28px 22px;
-  border-radius: 25px;
-  background: #ffffffc9;
-  box-shadow: 0 8px 25px #b97c9b22;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.65);
+    border-radius: 22px;
+    box-shadow: 0 5px 20px #e9a9c2;
 }
 
-.reasons p {
-  padding: 10px 0;
-  border-bottom: 1px solid #f5dce8;
+#letter {
+    display: none;
+    text-align: left;
+    white-space: pre-line;
+    line-height: 2;
+    font-size: 16px;
 }
 
-.envelope {
-  font-size: 100px;
-  margin: 20px;
-  animation: float 2s infinite;
-}
-
-.letter {
-  display: none;
-  background: #fffafd;
-  border: 1px solid #f4cadd;
-  border-radius: 20px;
-  padding: 25px;
-  max-width: 520px;
-  margin: 25px auto;
-  text-align: left;
-  line-height: 2;
-  animation: appear 1s ease;
-}
-
-.letter p {
-  margin-bottom: 17px;
-  overflow-wrap: anywhere;
-}
-
-.cake {
-  font-size: 110px;
-  animation: bounce 2s infinite;
-  margin: 20px;
-}
-
-.candles {
-  font-size: 35px;
-  animation: flicker .7s infinite alternate;
-}
-
-.final {
-  display: none;
-  background: white;
-  border-radius: 22px;
-  max-width: 500px;
-  padding: 30px 20px;
-  margin: 25px auto;
-  animation: appear 1s ease;
-}
-
-footer {
-  background: #f7dce9;
-  padding: 35px 15px;
-}
-
-.heart {
-  position: fixed;
-  bottom: -30px;
-  pointer-events: none;
-  z-index: 10;
-  animation: rise 7s linear forwards;
-}
-
-@keyframes float {
-  50% { transform: translateY(-15px) rotate(8deg); }
+#cake {
+    font-size: 90px;
+    margin: 20px;
+    animation: bounce 1.5s infinite;
 }
 
 @keyframes bounce {
-  50% { transform: translateY(-12px); }
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
 }
 
-@keyframes flicker {
-  to { transform: scale(1.15); opacity: .7; }
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: floatUp 7s linear infinite;
+    pointer-events: none;
+    z-index: 0;
 }
 
-@keyframes rise {
-  to {
-    transform: translateY(-110vh) rotate(360deg);
-    opacity: 0;
-  }
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
 }
 
-@keyframes appear {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+footer {
+    padding: 30px 15px;
+    font-size: 15px;
 }
 </style>
 </head>
 
 <body>
 
-<!-- WELCOME -->
 <section class="hero">
-  <div class="flower">🌸</div>
-  <p>✨ A little world made just for you ✨</p>
+    <h1>Happy Birthday Archa ❤️</h1>
 
-  <h1>Happy Birthday<br>Archa ❤️</h1>
+    <div class="date">🎀 December 08 🎀</div>
 
-  <p>
-    Today is not just another day...
-    <br>
-    It's the day someone incredibly special was born.
-  </p>
+    <p class="subtitle">
+        Today is all about you, my favourite person.
+        You deserve all the happiness in this world. 💗
+    </p>
 
-  <button onclick="goTo('reasons')">
-    Start Your Surprise 💌
-  </button>
+    <p>💕 A little surprise made with lots of love.</p>
 
-  <p style="margin-top:25px">
-    Made with all my love ♡
-  </p>
+    <button onclick="document.getElementById('special').scrollIntoView({behavior:'smooth'})">
+        Open Your Surprise 💌
+    </button>
 </section>
 
-<!-- REASONS -->
-<section id="reasons">
-  <h2>Why You're So Special 🌷</h2>
+<section id="special">
+    <h2>Why You're So Special 🌷</h2>
 
-  <div class="card reasons">
-    <p>💕 Your smile makes my world brighter.</p>
-    <p>🦋 Your presence makes everything beautiful.</p>
-    <p>🌸 You make ordinary moments special.</p>
-    <p>✨ Your happiness means everything to me.</p>
-    <p>❤️ And I'll always love you for being YOU.</p>
-  </div>
-</section>
-
-<!-- PERSONAL LOVE LETTER -->
-<section id="letterSection">
-  <h2>A Letter From My Heart 💌</h2>
-  <p>Something I've always wanted to tell you...</p>
-
-  <div class="envelope">💌</div>
-
-  <button onclick="openLetter()" id="letterButton">
-    Open Your Letter ❤️
-  </button>
-
-  <div class="letter" id="letter">
-
-    <h2 style="text-align:center">
-      എന്റെ പൊന്നൂ... 🌸
-    </h2>
-
-    <p>
-      ഞാൻ നിന്നെ ആദ്യമായി കണ്ടത് മുതൽ ഇന്ന് ഈ നിമിഷം വരെ
-      നിന്നെ സ്നേഹിച്ചുകൊണ്ടിരിക്കുകയാണ്. കൂടുതൽ നിന്നോട്
-      അടുക്കുമ്പോഴൊക്കെ എനിക്ക് നിന്നോടുള്ള പ്രണയം
-      കൂടിക്കൂടി വരികയാണ് പൊന്നൂ.
-    </p>
-
-    <p>
-      എന്റെ ലൈഫിൽ എന്നെ ചേർത്തുനിർത്തിയ ആളാണ് നീ.
-      അതുപോലെ തന്നെ നിന്റെ ലൈഫിൽ നിന്റെ കൂടെ എന്നും
-      ഞാൻ ഉണ്ടാവും, അത് ഞാൻ നിനക്ക് ഉറപ്പുനൽകുന്നു.
-    </p>
-
-    <p>
-      നിന്റെ ആ കണ്ണുകളുണ്ടല്ലോ ആർച്ചേ...
-      "I love those eyes 🥺😚"
-      അത് നിന്നെ കൂടുതൽ സുന്ദരിയാക്കുന്നു.
-      അല്ലെങ്കിലും എന്റെ കുട്ടി സുന്ദരിയാണല്ലോ,
-      അതു വേറെ കാര്യം 😌💗
-    </p>
-
-    <p>
-      ഞാൻ നിന്നെ കണ്ട ദിവസം മുതൽ ദൈവത്തോട്
-      പ്രാർത്ഥിച്ചിട്ടുണ്ടായിരുന്നു നിന്നെ എനിക്ക് തന്നെ
-      തരണമെന്ന്. അവസാനം എനിക്ക് നിന്നെ തന്നെ കിട്ടി 💖
-    </p>
-
-    <p>
-      എനിക്ക് അറിയാം, ഞാൻ നിന്നെ ഒരുപാട് വേദനിപ്പിച്ചിട്ടുണ്ട്.
-      പക്ഷേ അതൊന്നും അറിഞ്ഞുകൊണ്ട് ചെയ്തതായിരുന്നില്ല.
-      ഞാൻ പെട്ടെന്ന് ദേഷ്യം വരുന്ന ഒരാളായിരുന്നു.
-      എന്നാൽ ഇപ്പോൾ നീ എന്റെ ലൈഫിൽ വന്നതോടെ
-      അതൊക്കെ മാറിവരുന്നുണ്ട്. അതിൽ ഞാൻ ഒരുപാട്
-      സന്തോഷവാനാണ്.
-    </p>
-
-    <p>
-      നീ എന്നും എന്റെ കൂടെ വേണമെന്നാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്.
-      അല്ല, എനിക്ക് നീ വേണം, എന്തായാലും.
-      നമ്മൾ ഒരുമിച്ച് മുന്നോട്ട് പോകും.
-    </p>
-
-    <p>
-      പൊന്നൂ, ഇന്നലെ രാത്രി ഞാൻ എന്റെ "personal"
-      കാര്യമാണെന്ന് പറഞ്ഞത് നിനക്ക് വിഷമമുണ്ടാക്കി
-      എന്ന് എനിക്ക് അറിയാം. പക്ഷേ ഞാനത് എന്തിനാണ്
-      പറഞ്ഞതെന്ന് അറിയാമോ? നിന്നോട് എന്തോ ചോദിച്ചപ്പോൾ
-      നീ നിന്റെ സീക്രട്ട് ആണെന്ന് പറഞ്ഞില്ലേ?
-      അത് കേട്ടപ്പോൾ എനിക്ക് വിഷമമായി.
-      എനിക്ക് അതിൽ വിഷമിക്കാൻ ഒന്നുമില്ലായിരുന്നു
-      സത്യത്തിൽ. നിന്റെ സീക്രട്ട് അല്ലേ ഞാനും 😌
-    </p>
-
-    <p>
-      ഇന്നലെ എന്റെ പെരുമാറ്റം തീരെ ശരിയായില്ലല്ലേ...
-      "I am really sorry 💖"
-    </p>
-
-    <p>
-      നീ എന്നോട് മിണ്ടാതിരിക്കല്ലേ ട്ടോ...
-    </p>
-
-    <p>
-      പിന്നെ ഇന്ന് നിന്റെ ബർത്ത്ഡേ അല്ലേ!
-      ഒരുപാട് സന്തോഷമായിട്ടിരിക്കണം.
-      നീ നാട്ടിൽ ഉണ്ടായിരുന്നെങ്കിൽ ഞാൻ നിന്നെ കാണാൻ
-      വരുമായിരുന്നു. ഇന്ന് സാരമില്ല, ഇനിയും കാണാലോ.
-    </p>
-
-    <p>
-      ഇനിയുള്ള എല്ലാ ബർത്ത്ഡേയും നമ്മൾ ഒരുമിച്ച്
-      തന്നെ ഉണ്ടാവട്ടെ എന്ന് ഞാൻ ആഗ്രഹിക്കുന്നു.
-    </p>
-
-    <p>
-      ഇത് വലിയൊരു ലെറ്ററായിട്ടൊന്നും എടുക്കണ്ടാട്ടോ.
-      നിനക്ക് ഒരുപാട് നല്ലൊരു ജന്മദിനാശംസകൾ നേരുന്നു പൊന്നേ.
-    </p>
-
-    <p>
-      "Happy Birthday my dear love 💕
-      <br>
-      I am really lucky to have you in my life 💖😚"
-    </p>
-
-    <p>
-      വേഗം നാട്ടിലേക്ക് വരൂ... 👉🏻👈🏻
-    </p>
-
-    <p>
-      എന്നും ഞാൻ നിന്റെ കൂടെയുണ്ടാവും. 🧿💖
-    </p>
-
-    <h2 style="text-align:center;margin-top:25px">
-      ഒരുപാട് സ്നേഹത്തോടെ... ❤️
-    </h2>
-
-  </div>
-</section>
-
-<!-- CAKE -->
-<section>
-  <h2>Make A Wish, Birthday Girl! 🎂</h2>
-
-  <p>Close your eyes and make a beautiful wish ✨</p>
-
-  <div class="candles">🕯️ 🕯️ 🕯️</div>
-  <div class="cake">🎂</div>
-
-  <button onclick="celebrate()">
-    Celebrate Archa! 🎉
-  </button>
-
-  <p id="cakeMessage"></p>
-</section>
-
-<!-- FINAL SURPRISE -->
-<section>
-  <h2>One Last Surprise 🥹</h2>
-
-  <p>Something special is waiting for you...</p>
-
-  <button onclick="finalSurprise()">
-    Tap Here 💝
-  </button>
-
-  <div class="final" id="final">
-    <h2>Hey, My Girl! ❤️</h2>
-
-    <p>
-      If I could give you one gift,
-      I would let you see yourself through my eyes.
-    </p>
-
-    <p>
-      Then you would understand just how special
-      and beautiful you are to me.
-    </p>
-
-    <p>
-      No matter how many birthdays come and go,
-      I hope you always find reasons to smile.
-    </p>
-
-    <p>
-      You deserve the whole universe, Archa! 🌷
-    </p>
-
-    <div style="font-size:40px;margin-top:20px">
-      💗 🌸 🦋 ✨ 💗
+    <div class="card">
+        <p>💕 Your smile makes my world brighter.</p>
+        <p>🥺 Your eyes are my favourite place to get lost in. 😚💗</p>
+        <p>🌸 Your presence makes every moment beautiful.</p>
+        <p>🫶 You make my ordinary days special.</p>
+        <p>💖 You're my favourite person, always.</p>
     </div>
+</section>
 
-    <h2 style="margin-top:20px">
-      Happy Birthday! ❤️
-    </h2>
-  </div>
+<section>
+    <h2>A Letter For You 💌</h2>
+
+    <p>A little something from my heart...</p>
+
+    <button onclick="toggleLetter()">Open Your Letter ❤️</button>
+
+    <div class="card" id="letter">
+എന്റെ പൊന്നൂ... 🌸
+
+ഞാൻ നിന്നെ ആദ്യമായി കണ്ടത് മുതൽ ഇന്ന് ഈ നിമിഷം വരെ നിന്നെ സ്നേഹിച്ചുകൊണ്ടിരിക്കുകയാണ്. കൂടുതൽ നിന്നോട് അടുക്കുമ്പോഴൊക്കെ എനിക്ക് നിന്നോടുള്ള പ്രണയം കൂടിക്കൂടി വരികയാണ് പൊന്നൂ.
+
+എന്റെ ലൈഫിൽ എന്നെ ചേർത്തുനിർത്തിയ ആളാണ് നീ. അതുപോലെ തന്നെ നിന്റെ ലൈഫിൽ നിന്റെ കൂടെ എന്നും ഞാൻ ഉണ്ടാവും, അത് ഞാൻ നിനക്ക് ഉറപ്പുനൽകുന്നു.
+
+നിന്റെ ആ കണ്ണുകളുണ്ടല്ലോ ആർച്ചേ...
+"I love those eyes 🥺😚"
+അത് നിന്നെ കൂടുതൽ സുന്ദരിയാക്കുന്നു. അല്ലെങ്കിലും എന്റെ കുട്ടി സുന്ദരിയാണല്ലോ, അതു വേറെ കാര്യം 😌💗
+
+ഞാൻ നിന്നെ കണ്ട ദിവസം മുതൽ ദൈവത്തോട് പ്രാർത്ഥിച്ചിട്ടുണ്ടായിരുന്നു നിന്നെ എനിക്ക് തന്നെ തരണമെന്ന്. അവസാനം എനിക്ക് നിന്നെ തന്നെ കിട്ടി 💖
+
+എനിക്ക് അറിയാം, ഞാൻ നിന്നെ ഒരുപാട് വേദനിപ്പിച്ചിട്ടുണ്ട്. പക്ഷേ അതൊന്നും അറിഞ്ഞുകൊണ്ട് ചെയ്തതായിരുന്നില്ല. ഞാൻ പെട്ടെന്ന് ദേഷ്യം വരുന്ന ഒരാളായിരുന്നു. എന്നാൽ ഇപ്പോൾ നീ എന്റെ ലൈഫിൽ വന്നതോടെ അതൊക്കെ മാറിവരുന്നുണ്ട്. അതിൽ ഞാൻ ഒരുപാട് സന്തോഷവാനാണ്.
+
+നീ എന്നും എന്റെ കൂടെ വേണമെന്നാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്. അല്ല, എനിക്ക് നീ വേണം, എന്തായാലും. നമ്മൾ ഒരുമിച്ച് മുന്നോട്ട് പോകും.
+
+പൊന്നൂ, ഇന്നലെ രാത്രി ഞാൻ എന്റെ "personal" കാര്യമാണെന്ന് പറഞ്ഞത് നിനക്ക് വിഷമമുണ്ടാക്കി എന്ന് എനിക്ക് അറിയാം. പക്ഷേ ഞാനത് എന്തിനാണ് പറഞ്ഞതെന്ന് അറിയാമോ? നിന്നോട് എന്തോ ചോദിച്ചപ്പോൾ നീ നിന്റെ സീക്രട്ട് ആണെന്ന് പറഞ്ഞില്ലേ? അത് കേട്ടപ്പോൾ എനിക്ക് വിഷമമായി. എനിക്ക് അതിൽ വിഷമിക്കാൻ ഒന്നുമില്ലായിരുന്നു സത്യത്തിൽ. നിന്റെ സീക്രട്ട് അല്ലേ ഞാനും 😌
+
+ഇന്നലെ എന്റെ പെരുമാറ്റം തീരെ ശരിയായില്ലല്ലേ...
+"I am really sorry 💖"
+
+നീ എന്നോട് മിണ്ടാതിരിക്കല്ലേ ട്ടോ...
+
+പിന്നെ ഇന്ന് നിന്റെ ബർത്ത്ഡേ അല്ലേ! ഒരുപാട് സന്തോഷമായിട്ടിരിക്കണം. നീ നാട്ടിൽ ഉണ്ടായിരുന്നെങ്കിൽ ഞാൻ നിന്നെ കാണാൻ വരുമായിരുന്നു. ഇന്ന് സാരമില്ല, ഇനിയും കാണാലോ.
+
+ഇനിയുള്ള എല്ലാ ബർത്ത്ഡേയും നമ്മൾ ഒരുമിച്ച് തന്നെ ഉണ്ടാവട്ടെ എന്ന് ഞാൻ ആഗ്രഹിക്കുന്നു.
+
+ഇത് വലിയൊരു ലെറ്ററായിട്ടൊന്നും എടുക്കണ്ടാട്ടോ. നിനക്ക് ഒരുപാട് നല്ലൊരു ജന്മദിനാശംസകൾ നേരുന്നു പൊന്നേ.
+
+"Happy Birthday my dear love 💕
+I am really lucky to have you in my life 💖😚"
+
+വേഗം നാട്ടിലേക്ക് വരൂ... 👉🏻👈🏻
+
+എന്നും ഞാൻ നിന്റെ കൂടെയുണ്ടാവും. 🧿💖
+    </div>
+</section>
+
+<section>
+    <h2>Make a Wish, My Love! 🎂</h2>
+
+    <div id="cake">🎂</div>
+
+    <p>Close your eyes and make a beautiful wish, ponnu! 🥺💗</p>
+
+    <button onclick="celebrate()">Celebrate 🎉</button>
+
+    <h2 id="celebration"></h2>
+</section>
+
+<section>
+    <h2>One Last Surprise 💝</h2>
+
+    <button onclick="lastSurprise()">Tap Here ❤️</button>
+
+    <p id="lastMessage"></p>
 </section>
 
 <footer>
-  <p>Made with endless love for Archa ❤️</p>
-  <p>You're my favourite person in this world.</p>
-  <p style="margin-top:15px">🌸 Forever & Always 🌸</p>
+    Made with endless love, just for you Archa. 💗
+    <p>Forever yours 🧿</p>
 </footer>
 
 <script>
+function toggleLetter() {
+    const letter = document.getElementById("letter");
 
-function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "heart";
-
-  const items = ["💗","💕","🌸","✨","🦋"];
-
-  heart.innerHTML = items[
-    Math.floor(Math.random()*items.length)
-  ];
-
-  heart.style.left = Math.random()*100 + "vw";
-  heart.style.fontSize = (15+Math.random()*20)+"px";
-
-  document.body.appendChild(heart);
-
-  setTimeout(() => heart.remove(),7000);
-}
-
-setInterval(createHeart,650);
-
-function goTo(id) {
-  document.getElementById(id).scrollIntoView({
-    behavior:"smooth"
-  });
-}
-
-function openLetter() {
-  const letter = document.getElementById("letter");
-  const btn = document.getElementById("letterButton");
-
-  if(letter.style.display === "block") {
-    letter.style.display = "none";
-    btn.innerText = "Open Your Letter ❤️";
-  } else {
-    letter.style.display = "block";
-    btn.innerText = "Close Letter 💌";
-    letter.scrollIntoView({
-      behavior:"smooth",
-      block:"center"
-    });
-  }
+    if (letter.style.display === "block") {
+        letter.style.display = "none";
+    } else {
+        letter.style.display = "block";
+    }
 }
 
 function celebrate() {
-  for(let i=0;i<40;i++) {
-    setTimeout(createHeart,i*70);
-  }
-
-  document.getElementById("cakeMessage").innerText =
-    "Happy Birthday, Archa! May all your wishes come true! ❤️";
+    document.getElementById("celebration").innerHTML =
+        "Happy Birthday, my beautiful girl! 🥳💖🎂";
+    createHearts();
 }
 
-function finalSurprise() {
-  document.getElementById("final").style.display = "block";
-
-  for(let i=0;i<35;i++) {
-    setTimeout(createHeart,i*100);
-  }
-
-  document.getElementById("final").scrollIntoView({
-    behavior:"smooth",
-    block:"center"
-  });
+function lastSurprise() {
+    document.getElementById("lastMessage").innerHTML =
+        "I LOVE YOU SO MUCH, PONNU! 🥺❤️<br>You are my today, tomorrow and forever. 💍";
+    createHearts();
 }
 
+function createHearts() {
+    for (let i = 0; i < 20; i++) {
+        let heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = ["💗", "💕", "🌸", "❤️", "🦋"][
+            Math.floor(Math.random() * 5)
+        ];
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+        heart.style.fontSize = (18 + Math.random() * 20) + "px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 7500);
+    }
+}
+
+setInterval(createHearts, 1800);
 </script>
 
 </body>
