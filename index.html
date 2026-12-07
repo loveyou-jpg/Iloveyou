@@ -109,7 +109,7 @@ button:active {
 .heart {
     position: fixed;
     bottom: -30px;
-    animation: floatUp 7s linear infinite;
+    animation: floatUp 15s linear infinite;
     pointer-events: none;
     z-index: 0;
 }
@@ -249,7 +249,7 @@ function celebrate() {
 
 function lastSurprise() {
     document.getElementById("lastMessage").innerHTML =
-        "I LOVE YOU SO MUCH, PONNU! 🥺❤️<br>You are my today, tomorrow and forever. 💍";
+        "I LOVE YOU SO MUCH, PONNEEE..! 💋🥺❤️<br>You are my today, tomorrow and forever. 💍";
     createHearts();
 }
 
@@ -257,7 +257,7 @@ function createHearts() {
     for (let i = 0; i < 20; i++) {
         let heart = document.createElement("div");
         heart.className = "heart";
-        heart.innerHTML = ["💗", "💕", "🌸", "❤️", "🦋"][
+        heart.innerHTML = ["💗", "💕", "🌸","ponnee😌💋", "❤️", "🦋"][
             Math.floor(Math.random() * 5)
         ];
         heart.style.left = Math.random() * 100 + "vw";
@@ -270,7 +270,7 @@ function createHearts() {
     }
 }
 
-setInterval(createHearts, 1800);
+setInterval(createHearts, 3000);
 </script>
 
 </body>
